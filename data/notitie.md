@@ -1,16 +1,16 @@
 ## Dennis
-- Geen nieuwe video; de laatste ("#bali #entrepreneur #ecommerce #lockedin", 18 sec) kreeg 9 views erbij en staat na 6 dagen op 841 views (1,3x de mediaan van 671,5). De Jensen Huang-clip blijft op 19.300 views (28,7x). Geen saves of reacties erbij.
-- "Hard to work" toont opnieuw 3.100 views, 26 saves en 1 reactie erbij, dezelfde cijfers als gisteren; de video staat niet in de ophaalronde van vandaag, dus dit is geen echte 24-uursgroei.
-- Views erbij vandaag 20 tegen 33 gisteren. De laatste 7 dagen tegen de 7 ervoor vergelijken kan niet door de meetdip van -216.470 op 19 november.
-- **Tip:** Plaats een nieuwe clip van onder de 20 seconden: vier van zulke clips (10 tot 19 sec) staan op 6,4x tot 7,2x de mediaan, terwijl de praatvideo's van 37 tot 100 sec allemaal op 0,6x blijven en er al 6 dagen niets nieuws staat.
+- Geen nieuwe video; de laatste ("#bali #entrepreneur #ecommerce #lockedin", 18 sec) kreeg 8 views erbij en staat na 7 dagen op 849 views (1,3x de mediaan van 673,5). Geen saves of reacties erbij op welke video dan ook.
+- "Hard to work" toont weer 3.100 views, 26 saves en 1 reactie erbij, maar de video zit niet in de ophaalronde van vandaag, dus dit is geen echte 24-uursgroei.
+- Views erbij vandaag 33 tegen 20 gisteren; de laatste 7 dagen samen 1.049. Vergelijken met de 7 dagen ervoor kan niet door de meetdip van -216.470 op 19 november.
+- **Tip:** Plaats deze week een nieuwe clip van onder de 20 seconden: de vier clips van 10 tot 19 sec uit oktober en november staan op 6,4x tot 7,2x de mediaan, terwijl de praatvideo's van 37 tot 100 sec op 0,6x blijven.
 
 ## Kaya
-- "Sorry voor de ruis" (96 sec) kreeg de meeste groei: 220 views en 6 saves erbij, en staat op 1.862 views (0,7x de mediaan van 2.837) met 1,72% saves.
-- "KLM business is stiekem best ass" kreeg 122 views erbij en staat op 3.588 views (1,3x). De 836 views bij "Kaya out" zijn net als gisteren geen betrouwbare 24-uursgroei.
-- Views erbij vandaag 841 tegen 1.194 gisteren. De laatste 7 dagen 10.823 tegen 8.036 de 7 dagen ervoor.
-- **Tip:** Geef de volgende lange video een caption die het onderwerp noemt in plaats van een excuus: "Product research" (125 sec) staat op 1,5x en "Part 2 goons" (121 sec) op 2,2x met 2,5% en 2,72% saves, terwijl "Sorry voor de ruis" met vergelijkbare saves op 0,7x blijft.
+- "Sorry voor de ruis" (96 sec) kreeg de meeste groei: 130 views en 1 save erbij, en staat op 1.992 views (0,7x de mediaan van 2.697,5) met 1,66% saves.
+- "KLM business is stiekem best ass" kreeg 79 views erbij en staat op 3.667 views (1,4x). De 836 views bij "Kaya out" tellen niet: die video zit niet in de ophaalronde van vandaag.
+- Views erbij vandaag 656 tegen 841 gisteren. De laatste 7 dagen 10.704 tegen 7.306 de 7 dagen ervoor.
+- **Tip:** Maak een vervolg op "Product research" (125 sec, 1,6x, 2,51% saves) en zet het onderwerp in de caption: lange video's met het onderwerp erin ("Part 2 goons" 2,3x, "Google ads Pt1" 1,4x) halen de mediaan, "Sorry voor de ruis" blijft op 0,7x.
 
 ## Niche
-- thomasvdleck: "Hoeveel van deze 3 herken jij?" staat op 117.500 views (44,5x de mediaan) en "Je toekomstige zelf kijkt mee." op 28.100 views (10,6x).
-- bramkoningsecom: de video over GTA 6 staat op 43.400 views (13,4x), "Oeps" op 40.500 (12,5x) en "Ik ga met vervroegd pensioen" op 39.900 (12,4x).
-- **Te leren:** De grootste uitschieter is een vraag met een getal ("Hoeveel van deze 3"), en nieuws (GTA 6) staat twee keer boven 3x.
+- thomasvdleck: "Hoeveel van deze 3 herken jij?" staat op 117.800 views (40,9x de mediaan) en "Je toekomstige zelf kijkt mee." op 28.200 views (9,8x).
+- bramkoningsecom: de video over GTA 6 staat op 43.400 views (14,2x), "Oeps" op 40.500 (13,2x) en "Ik ga met vervroegd pensioen" op 40.000 (13,0x).
+- **Te leren:** De grootste uitschieter is een vraag met een getal ("Hoeveel van deze 3"), en de DM-woord-video "Stuur 'WEBSHOP'" van thomasvdleck haalt 5,8x met 3,98% saves.
