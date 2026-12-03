@@ -8,7 +8,7 @@
 - "Uniqueness is my biggest strength" (19 sec) kreeg 125 views erbij en staat na 3,5 dag op 1.228 views (0,5x de mediaan van 2.524,5), wel met 22 reacties.
 - Verder kleine groei: "Sorry voor de ruis" 55 views erbij, "#fy #trending #foryoupage #ecommerce" 49. De 836 views bij "Kaya out" tellen niet: die video zit sinds 5 november niet in de ophaalrondes.
 - Views erbij vandaag 601 tegen 635 gisteren. De laatste 7 dagen 5.933 tegen 10.585 de 7 dagen ervoor.
-- **Tip:** Maak weer een uitlegvideo van rond 2 minuten: "Part 2 goons" (121 sec, 2,5x), "Product research" (125 sec, 1,8x) en "Google ads Pt1" (154 sec, 1,5x) zaten alle drie boven de mediaan met 2,5% tot 3,0% saves, terwijl de laatste 4 korte video's onder de mediaan bleven.
+- **Tip:** Maak weer een uitlegvideo van rond 2 minuten: "Part 2 goons" (121 sec, 2,5x), "Product research" (125 sec, 1,8x) en "Google ads Pt1" (154 sec, 1,5x) zaten alle drie boven de mediaan met 2,5% tot 3,0% saves, terwijl de nieuwste korte video (19 sec) op 0,5x staat.
 
 ## Niche
 - thomasvdleck: "Stuur 'WEBSHOP' in een DM" (96 sec) staat op 51.500 views (15,5x de mediaan) met 4,05% saves; bramkoningsecom: "Ik ga met vervroegd pensioen" (18 sec) op 40.100 views (15,7x) met 0,09% saves.
