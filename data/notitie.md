@@ -1,16 +1,16 @@
 ## Dennis
-- Nieuwe video zonder caption (13 sec) staat na een halve dag op 743 views, 1,1x de mediaan van 683, met 1 reactie en 0,13% saves.
-- De cursusvideo "Gratis 70+ video's Creative Strategy Course" kreeg 55 views erbij (760 totaal, 1,1x), de rest 12 of minder. De 3.100 views en 26 saves erbij bij "Hard to work" tellen niet: die video zit sinds 18 november niet meer in de ophaalrondes.
-- Views erbij vandaag 827 tegen 779 gisteren, vooral door de nieuwe video. De laatste 7 dagen 1.709 tegen 1.309 de 7 dagen ervoor.
-- **Tip:** Zet het cursusaanbod in een korte clip onder 20 sec met het DM-woord in een vastgepinde reactie: je clips van 10 tot 19 sec ("#bro", "#fy #bali", "#lockedin") haalden 6,3x tot 7,1x de mediaan, je uitlegvideo's van 38 tot 100 sec bleven op 0,6x en de cursusvideo (32 sec) groeide vandaag maar 55 views.
+- De clip zonder caption van gisteren (13 sec) kreeg 1.040 views en 15 shares erbij en staat op 1.783 views, 2,6x de mediaan van 685. De nieuwe video "Makkelijker wordt t niet" (34 sec) staat na een halve dag op 220 views, 0,3x de mediaan.
+- De 3.100 views en 26 saves erbij bij "Hard to work" tellen niet mee: dezelfde getallen als gisteren, die video zit sinds 18 november niet in de ophaalrondes.
+- Views erbij vandaag 1.304 tegen 827 gisteren. De laatste 7 dagen 2.993 tegen 1.302 de 7 dagen ervoor.
+- **Tip:** Zet onder de 13 sec clip die nog groeit een vastgepinde reactie met je cursusaanbod en het DM-woord, en houd de volgende video onder de 20 sec: je clips van 10 tot 19 sec staan op 2,6x tot 7,0x de mediaan, de 34 sec video op 0,3x.
 
 ## Kaya
-- "Uniqueness is my biggest strength" (19 sec) kreeg 131 views erbij en staat na 4,5 dag op 1.359 views (0,5x de mediaan van 2.544,5), wel met 22 reacties.
-- Verder kleine groei: "Zijn we al wakker?" 100 views erbij, "Sorry voor de ruis" 78. De 836 views bij "Kaya out" tellen niet: die video zit sinds 5 november niet in de ophaalrondes.
-- Views erbij vandaag 790 tegen 601 gisteren. De laatste 7 dagen 5.529 tegen 11.165 de 7 dagen ervoor, en er is al 4,5 dag geen nieuwe video.
-- **Tip:** Post een vervolg op "Product research" (125 sec, 1,7x, 2,48% saves) in hetzelfde lange uitlegformat als "Part 2 goons" (121 sec, 2,4x, 2,72% saves), want de korte video's van de laatste 2 weken ("Uniqueness" 0,5x, "Bro kijkt teveel Greg Lav" 0,6x) blijven onder de mediaan.
+- Nieuwe video "No excuses anymore" (88 sec) staat na 0,6 dag op 4.483 views, 1,8x de mediaan van 2.559,5, met 8 reacties en 0,62% saves.
+- Verder kleine groei: "Uniqueness is my biggest strength" 69 views erbij, "Sorry voor de ruis" 52. De 836 views bij "Kaya out" tellen niet mee (zelfde getal als gisteren, video zit niet in de ophaalrondes).
+- Views erbij vandaag 5.006 tegen 790 gisteren, vooral door de nieuwe video. De laatste 7 dagen 9.694 tegen 10.823 de 7 dagen ervoor.
+- **Tip:** Maak een deel 2 van "No excuses anymore" in hetzelfde lange format en pin een reactie die ernaar verwijst: je video's van 88 tot 125 sec ("No excuses" 1,8x, "Product research" 1,7x, "Part 2 goons" 2,4x) komen boven de mediaan, de korte video's van de laatste 2 weken ("Uniqueness" 0,6x, "Bro kijkt teveel Greg Lav" 0,6x) niet.
 
 ## Niche
-- thomasvdleck: "Stuur 'WEBSHOP' in een DM" (96 sec) staat op 55.600 views (16,7x de mediaan) met 4,02% saves; bramkoningsecom: "Ik snap oprecht niet dat je thuis woont en alsnog geen enkel risico durft te nemen" (99 sec) op 41.300 views (15,9x) met 0,42% saves.
-- deleventv scoort met nieuws over bekende apps: "Je kunt nu ook berichten inplannen in WhatsApp" 33.600 views (5,3x) en "Albert Heijn zit nu gewoon in ChatGPT" 32.700 views (5,2x), beide 1,7% saves.
-- **Te leren:** Een DM-woord in de caption ("WEBSHOP", 4,02% saves) en nieuws over een bekende app (rond 1,7%) leveren saves op; korte persoonlijke uitspraken van bramkoningsecom halen views maar 0,07% tot 0,15% saves.
+- thomasvdleck: "Stuur 'WEBSHOP' in een DM" (96 sec) op 57.200 views (15,9x de mediaan) met 3,99% saves; bramkoningsecom: "Ik snap oprecht niet dat je thuis woont en alsnog geen enkel risico durft te nemen" (99 sec) op 42.200 views (16,6x).
+- bramkoningsecom haalt ook views met korte zinnen over geld: "Mijn doel is om in de zomer droog te zijn" (14 sec, 37.800 views, 14,8x) en "Hier verdien ik het meeste geld mee" (24 sec, 33.100 views, 13,0x), maar met 0,08% tot 0,14% saves.
+- **Te leren:** Een korte persoonlijke zin over geld verdienen trekt views, een DM-woord in de caption ("WEBSHOP") levert daarnaast saves op.
