@@ -1,16 +1,17 @@
 ## Dennis
-- Rustige dag: de clip zonder caption (13 sec) kreeg 27 views erbij en staat op 1.864 views, 2,6x de mediaan van 723,5. "Makkelijker wordt t niet" (34 sec) kreeg er 4 bij en staat op 255 views, 0,4x de mediaan, met 0 reacties.
-- De 3.100 views en 26 saves erbij bij "Hard to work" tellen niet mee: weer dezelfde getallen, de video zit sinds 18 november niet in de ophaalrondes.
-- Views erbij vandaag 44 tegen 58 gisteren. De laatste 7 dagen 3.180 tegen 310 de 7 dagen ervoor.
-- **Tip:** Post als volgende video weer een korte clip van 10 tot 20 sec: "#bali" (19 sec, 6,1x), "#lockedin" (19 sec, 6,0x), de clip zonder caption (10 sec, 6,1x) en "#bro" (17 sec, 6,7x) deden het alle vier boven 6x de mediaan, terwijl de uitlegvideo's van 32 tot 100 sec op 0,5x tot 1,1x blijven.
+- "Hard to work" (7 sec, 77,6 dagen oud) groeit weer: +3.100 views, +400 likes, +55 shares, +26 saves en +1 reactie in 24 uur; staat op 216.600 views, 298,6x de mediaan van 725,5.
+- De drie nieuwste video's blijven stil: 1.890 views (2,6x de mediaan, +26 erbij), 791 views (1,1x, +6) en "Makkelijker wordt t niet" met 260 views (0,4x, +5).
+- Trend: 64 views erbij vandaag tegen 44 gisteren; laatste 7 dagen 3.237 views erbij tegen 268 in de 7 dagen ervoor.
+- **Tip:** Pin onder "Hard to work" een reactie die doorverwijst naar een nieuwe video in hetzelfde 7-seconden Claude-format, want dat is de enige video die nu nog groeit.
 
 ## Kaya
-- "No excuses anymore" (88 sec) kreeg 3.300 views, 6 saves en 0 reacties erbij en staat na 3,6 dag op 68.700 views, 25,1x de mediaan van 2.739,5. De likes blijven op 0,26%.
-- Nieuw: "Yusu een skill issue als je nu nog te lui bent" (17 sec) staat na een halve dag op 435 views, 0,2x de mediaan, met 8,28% likes en 1,38% saves. Een eerste dag is nog niet compleet.
-- De 836 views bij "Kaya out" tellen niet mee (weer hetzelfde getal, de video zit niet in de ophaalrondes). Views erbij vandaag 4.273 tegen 5.985 gisteren. De laatste 7 dagen 73.122 tegen 9.753 de 7 dagen ervoor.
-- **Tip:** Zet onder "No excuses anymore" een vastgepinde reactie met een vraag aan de kijker: de video krijgt nog 3.300 views per dag, maar heeft 9 reacties op 68.700 views en kreeg er vandaag 0 bij.
+- "Kaya out" (35,6 dagen oud) groeit weer: +836 views, +22 likes, +10 shares, +2 reacties en +1 save in 24 uur.
+- Nieuwe video "Yusu een skill issue als je nu nog te lui bent" (17 sec) staat na 1,5 dag op 727 views, 0,3x de mediaan van 2.746,5; eerste 24 uur 577 views.
+- "No excuses anymore" (88 sec) staat op 68.700 views, 25,0x de mediaan.
+- Trend: 804 views erbij vandaag tegen 4.273 gisteren; laatste 7 dagen 73.291 views erbij tegen 7.954 in de 7 dagen ervoor.
+- **Tip:** Maak een deel 2 van "No excuses anymore" in dezelfde lengte rond 88 seconden, want de korte versie van hetzelfde thema (17 sec) blijft op 0,3x de mediaan.
 
 ## Niche
-- thomasvdleck: "Stuur 'WEBSHOP' in een DM" (96 sec) op 68.400 views, 18,3x de mediaan, met 3,98% saves, het hoogste aandeel van alle uitschieters.
-- bramkoningsecom: "Ik snap oprecht niet dat je thuis woont en alsnog geen enkel risico durft te nemen" (99 sec) op 48.900 views, 13,8x; ook "Mijn doel is om in de zomer droog te zijn" (14 sec, 12,7x) en "Hier verdien ik het meeste geld mee" (24 sec, 10,2x).
-- **Te leren:** Een gratis aanbod via één DM-woord in de caption levert de meeste saves op; een korte persoonlijke uitspraak over geld of een doel levert de meeste views op.
+- thomasvdleck: 74.700 views, 20,5x zijn mediaan, 96 sec, 3,96% saves; caption opent met "Stuur 'WEBSHOP' in een DM" en "als ik vandaag opnieuw zou beginnen".
+- bramkoningsecom: 51.500 views, 13,9x zijn mediaan, met een stelling als opening ("Ik snap oprecht niet dat je thuis woont..."); 10 van de 16 uitschieters in 14 dagen komen van dit account.
+- **Te leren:** de uitschieter met de meeste saves combineert een DM-woord met een "opnieuw beginnen"-scenario; de rest opent vooral met een persoonlijke stelling of mening.
