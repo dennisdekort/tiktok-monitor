@@ -2,7 +2,7 @@
 - "Hard to work" staat weer op +3.100 views, +26 saves en +1 reactie, maar het accounttotaal steeg maar met 27 views; dit is hetzelfde meetverschil als eerdere dagen en geen echte nieuwe groei.
 - De nieuwste video (19 sec, zonder caption, 6,5 dagen oud) staat op 333 views, 0,5x de mediaan van 692; op dag 1 haalde hij 294 views, met 8,41% likes en 0 saves. Sinds 10 december is er geen nieuwe video bijgekomen.
 - Trend: 27 views erbij vandaag tegen 8 gisteren; laatste 7 dagen 466 views erbij tegen 2.479 in de 7 dagen ervoor.
-- **Tip:** Plaats weer een korte clip van maximaal 19 sec: vijf clips van 7 tot 19 sec haalden 6,2x tot 312,8x de mediaan ("Hard to work" 7 sec, de Jensen Huang-clip 17 sec op 28,0x, "#bro #lockedin" 17 sec op 7,0x), terwijl je laatste twee video's op 0,5x en 0,4x bleven.
+- **Tip:** Plaats weer een korte clip van maximaal 19 sec: zes clips van 7 tot 19 sec haalden 6,2x tot 312,8x de mediaan ("Hard to work" 7 sec, de Jensen Huang-clip 17 sec op 28,0x, "#bro #lockedin" 17 sec op 7,0x), terwijl je laatste twee video's op 0,5x en 0,4x bleven.
 
 ## Kaya
 - "No excuses anymore" (88 sec, 12,6 dagen oud) groeit door: +7.500 views, +15 likes en +6 saves, nu 103.800 views (36,0x de mediaan van 2.884), maar er kwam maar 1 reactie bij (10 in totaal).
