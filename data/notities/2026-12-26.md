@@ -8,7 +8,7 @@
 - "Kaya out" (52,6 dagen oud) groeit opnieuw: 836 views, 10 shares en 2 reacties erbij, nu 1.948 views (0,7x de mediaan van 2.799).
 - Eerste dag van "work so hard...": 656 views, 0,2x de mediaan; nu 771 views met 8 reacties en 10,38% likes.
 - Trend: 791 views en 4 saves erbij vandaag tegen 1.335 views gisteren; de laatste 7 dagen 7.539 views tegen 64.554 in de 7 dagen ervoor.
-- **Tip:** Maak een deel 2 van "Kaya out" (60 seconden) of zet er een vastgepinde reactie onder met een vervolgvraag: het is de enige oudere video die opnieuw groeit (836 views en 10 shares erbij), terwijl de drie nieuwste clips van 11 tot 25 seconden op 0,2x blijven.
+- **Tip:** Maak een deel 2 van "Kaya out" (60 seconden) of zet er een vastgepinde reactie onder met een vervolgvraag: het is de enige oudere video die opnieuw groeit (836 views en 10 shares erbij), terwijl de drie nieuwste clips van 11 tot 25 seconden op 0,2x tot 0,3x blijven.
 
 ## Niche
 - thomasvdleck: "Stuur 'AI' naar mijn Instagram ... gratis stappenplan" haalde 67.300 views, 16,0x de eigen mediaan (51 seconden).
