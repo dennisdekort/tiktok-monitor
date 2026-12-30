@@ -1,16 +1,16 @@
 ## Dennis
-- Geen nieuwe video in 18,5 dagen. Grootste stijging in 24 uur: 4 views erbij voor de 13-secondenclip zonder caption, nu 2.010 views (2,9x de mediaan van 695,5); verder geen saves of reacties erbij.
-- De 3.100 views, 26 saves en 1 reactie erbij bij "Hard to work" zijn geen groei van vandaag: die video zit niet in de 20 video's die nu worden opgehaald, de vergelijking gaat over een oude meting.
-- Trend: 12 views erbij vandaag tegen 10 gisteren; de laatste 7 dagen 126 views tegen 100 in de 6 vergelijkbare dagen ervoor (20 december niet meegeteld).
-- **Tip:** Post een clip onder 20 seconden met alleen hashtags of zonder caption: 7 van de 8 zulke clips uit de laatste 62 dagen haalden 1,0x de mediaan of meer (719 tot 19.400 views), terwijl de twee recente video's van 32 en 34 seconden met een uitgeschreven caption op 804 en 315 views bleven.
+- "Hard to work" (7 sec, 98,6 dagen oud) groeit weer: +3.100 views, +55 shares, +26 saves en +1 reactie in 24 uur, nu 216.600 views (311,2x de mediaan van 696).
+- De andere video's kregen elk 3 views of minder erbij; de nieuwste video is 19,5 dagen oud, dus er is geen eerste dag om te vergelijken.
+- Trend: 23 views erbij vandaag tegen 12 gisteren; 139 views in de laatste 7 dagen. Vergelijken met de 7 dagen ervoor kan niet goed door de daling van 9.216 views op 20 december.
+- **Tip:** Zet een vastgepinde reactie onder "Hard to work" die naar een nieuwe video of je DM verwijst, want die video trekt nog 3.100 views per dag en je hebt al 19,5 dagen niets gepost.
 
 ## Kaya
-- Nieuw: "YouTube coming soon" (24 seconden) staat na ongeveer 14 uur op 671 views (0,3x de mediaan van 2.573), met 19 reacties en 12,52% likes. "momentum" stond op hetzelfde moment op 1.034 views.
-- "momentum" kreeg de meeste views erbij: 256 views en 3 saves, nu 1.930 views (0,8x). "Hey Claude maak me goed in meta" kreeg ook 3 saves erbij. De 836 views bij "Kaya out" tellen niet: die video wordt niet meer opgehaald.
-- Trend: 1.666 views en 20 reacties erbij vandaag tegen 1.373 views en 1 reactie gisteren; de laatste 7 dagen 10.277 views tegen 30.655 in de 7 dagen ervoor, toen "No excuses anymore" nog groeide.
-- **Tip:** Beantwoord vandaag een van de 19 reacties onder "YouTube coming soon" met een videoreactie: de video heeft met 12,52% het hoogste likepercentage van haar laatste tien video's, maar blijft met 671 views achter op "momentum", dus de kijkers die hem zien reageren wel, alleen het bereik ontbreekt nog.
+- "Kaya out" (56,6 dagen oud) groeit weer: +836 views, +10 shares en +2 reacties in 24 uur, nu 1.948 views.
+- Nieuwe video "eat or get eaten" (60 sec) staat na 0,5 dag op 1.596 views, 0,6x de mediaan van 2.536; "YouTube coming soon" kreeg +287 views en staat op 958 (0,4x).
+- Trend: 2.679 views erbij vandaag tegen 1.666 gisteren; laatste 7 dagen 11.047 views tegen 24.597 in de 7 dagen ervoor.
+- **Tip:** De laatste 7 video's (11 tot 60 sec) bleven op 0,3x tot 0,8x de mediaan, terwijl "No excuses anymore" (88 sec, 44,2x) en "DM staat open voor vragen" (72 sec, 10,2x) je uitschieters zijn: maak de volgende weer 70 tot 90 seconden in dat format.
 
 ## Niche
-- thomasvdleck blijft bovenaan met "Stuur 'AI' naar mijn Instagram" (67.800 views, 16,2x de eigen mediaan) en twee vraagcaptions: "Aan wie zou je dit vragen?" (51.500 views, 12,3x) en "Hoeveel van je leven leef je echt?" (45.600 views, 10,9x).
-- Nieuw: yasarecom haalde 19.700 views (8,3x) met een persoonlijk verhaal ("Op mijn 13e verkocht ik...") en bramkoningsecom 43.200 views (8,0x) met een gesprek over geld ("Ik ben 23, Michael is 57").
-- **Te leren:** Beide nieuwe uitschieters zijn een persoonlijk verhaal in de ik-vorm met een leeftijd als getal in de caption.
+- yasarecom haalde 56.400 views (25,2x de mediaan) met een persoonlijk verhaal dat begint bij "Op mijn 13e"; bramkoningsecom 64.200 views (11,7x) met een gesprek waarin leeftijden 23 en 57 in de caption staan.
+- thomasvdleck had drie video's boven 10x: 68.000 views (16,8x, gratis AI-stappenplan via DM), 51.600 (12,8x, "Aan wie zou je dit vragen?") en 46.100 (11,4x, "Hoeveel van je leven leef je echt?").
+- **Te leren:** Captions met een directe vraag aan de kijker of een concreet getal (een leeftijd) scoorden 11,4x tot 25,2x de mediaan.
